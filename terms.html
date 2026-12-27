@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f6b53">
+  <meta name="description" content="Terms of Service for Islam Everywhere: Quran, Namaz.">
+  <title>Terms of Service — Islam Everywhere</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f3e9; --surface: rgba(255,255,255,.9); --text: #17251f;
+      --muted: #5e6b65; --primary: #0f6b53; --soft: #e2f1ea;
+      --gold: #b6872d; --border: #d9ded8; --shadow: 0 16px 42px rgba(26,54,43,.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1713; --surface: rgba(19,37,31,.92); --text: #edf6f1;
+        --muted: #adbbb4; --primary: #69c7a3; --soft: #183e31;
+        --gold: #e0b65f; --border: #2b463c; --shadow: 0 16px 42px rgba(0,0,0,.28);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(182,135,45,.12), transparent 28rem),
+        radial-gradient(circle at 88% 8%, rgba(15,107,83,.13), transparent 30rem),
+        var(--bg);
+      font: 16px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    a { color: var(--primary); text-underline-offset: 3px; }
+    .skip {
+      position: absolute; left: 1rem; top: -5rem; z-index: 10; padding: .7rem 1rem;
+      color: #fff; background: #0f6b53; border-radius: .6rem;
+    }
+    .skip:focus { top: 1rem; }
+    .page { width: min(100% - 2rem, 52rem); margin: auto; padding: 2rem 0 4.5rem; }
+    .hero {
+      position: relative; overflow: hidden; padding: clamp(1.6rem,5vw,3rem); color: #fff;
+      background: linear-gradient(145deg,#0a4d3c,#0f7559); border-radius: 1.5rem;
+      border: 1px solid rgba(255,255,255,.14); box-shadow: var(--shadow);
+    }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; border: 1px solid rgba(235,201,125,.25);
+      transform: rotate(45deg);
+    }
+    .hero::before { width: 11rem; height: 11rem; right: -4rem; top: -5rem; }
+    .hero::after { width: 7rem; height: 7rem; right: 2rem; bottom: -5rem; }
+    .eyebrow {
+      margin: 0 0 .55rem; color: #f1d79c; font-size: .78rem; font-weight: 800;
+      letter-spacing: .13em; text-transform: uppercase;
+    }
+    h1 { margin: 0; max-width: 13ch; font-size: clamp(2rem,7vw,3.4rem); line-height: 1.05; letter-spacing: -.035em; }
+    .hero-copy { max-width: 42rem; margin: 1rem 0 0; color: #e5f3ed; }
+    .meta { margin: 1rem 0 0; color: #c9e2d8; font-size: .9rem; }
+    .summary, .toc, section {
+      margin-top: 1.15rem; padding: clamp(1.2rem,4vw,1.8rem); background: var(--surface);
+      border: 1px solid var(--border); border-radius: 1.15rem;
+      box-shadow: 0 8px 26px rgba(26,54,43,.055); backdrop-filter: blur(8px);
+    }
+    .summary { border-left: .35rem solid var(--gold); }
+    .summary p { margin: 0; }
+    h2 { margin: 0 0 .75rem; color: var(--primary); font-size: 1.28rem; line-height: 1.3; }
+    h3 { margin: 1.35rem 0 .35rem; font-size: 1.03rem; }
+    p { margin: .65rem 0; }
+    ul { margin: .55rem 0; padding-left: 1.25rem; }
+    li + li { margin-top: .42rem; }
+    .toc ul {
+      display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .45rem 1.2rem;
+      margin: 0; padding: 0; list-style: none;
+    }
+    .toc a { display: inline-block; padding: .2rem 0; font-weight: 650; }
+    .table-wrap { overflow-x: auto; margin: .9rem 0; }
+    table { width: 100%; min-width: 39rem; border-collapse: collapse; font-size: .93rem; }
+    th, td { padding: .72rem .78rem; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--soft); }
+    .note { margin-top: 1rem; padding: .85rem 1rem; background: var(--soft); border-radius: .8rem; }
+    .contact { text-align: center; border-color: color-mix(in srgb,var(--gold) 55%,var(--border)); }
+    .contact a { font-weight: 750; }
+    footer { padding: 1.6rem .5rem 0; color: var(--muted); font-size: .86rem; text-align: center; }
+    code { padding: .12rem .35rem; background: var(--soft); border-radius: .35rem; font-size: .9em; }
+    @media (max-width: 38rem) {
+      .page { width: min(100% - 1rem,52rem); padding-top: .5rem; }
+      .hero, .summary, .toc, section { border-radius: 1rem; }
+      .toc ul { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to terms</a>
+  <main class="page" id="content">
+    <header class="hero">
+      <p class="eyebrow">Islam Everywhere</p>
+      <h1>Terms of Service</h1>
+      <p class="hero-copy">The rules for using the app, how Premium works, and what you can expect from us.</p>
+      <p class="meta">Effective and last updated: 27 December 2026</p>
+    </header>
+
+    <aside class="summary" aria-label="Terms summary">
+      <p><strong>In short:</strong> The app is free with ads, and Premium is optional. Google Play handles payments, cancellations and refunds. Prayer times and Qibla are calculated, so please check them locally. Your records stay on your phone, and we cannot restore them.</p>
+    </aside>
+
+    <nav class="toc" aria-label="Terms contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#about">About these terms</a></li>
+        <li><a href="#app">What the app offers</a></li>
+        <li><a href="#accuracy">Prayer times, Qibla and religious content</a></li>
+        <li><a href="#premium">Premium and payments</a></li>
+        <li><a href="#refunds">Refunds</a></li>
+        <li><a href="#ads">Ads and third-party services</a></li>
+        <li><a href="#records">Your records</a></li>
+        <li><a href="#use">Acceptable use</a></li>
+        <li><a href="#ownership">Content and ownership</a></li>
+        <li><a href="#changes">Updates and ending use</a></li>
+        <li><a href="#liability">Our responsibility to you</a></li>
+        <li><a href="#law">Law and disputes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section id="about">
+      <h2>1. About these terms</h2>
+<p>These Terms of Service apply to the Android application <strong>Islam Everywhere: Quran, Namaz</strong> (package <code>com.islamofficialeverywhere.app</code>), referred to as “the app.” The app is provided by the developer shown on its Google Play page (“we” or “us”). The developer’s contact details are shown there.</p>
+<p>By installing or using the app, you agree to these terms. If you do not agree, please do not use the app.</p>
+    </section>
+
+    <section id="app">
+      <h2>2. What the app offers</h2>
+<p>The app provides Quran reading and audio, prayer times with Azan, a Qibla compass, a Salah and Qaza tracker, prayer guides and related features. It does not require an account.</p>
+<p>The app is not directed to children under 13. If you are under the age of majority where you live, use the app with the permission of a parent or guardian.</p>
+<p>We give you a personal, non-exclusive, non-transferable permission to use the app on your own devices for lawful, non-commercial purposes.</p>
+    </section>
+
+    <section id="accuracy">
+      <h2>3. Prayer times, Qibla and religious content</h2>
+<ul>
+<li><strong>Prayer times</strong> are calculated from your location, the date and your settings. They can differ from your local mosque or authority. Please check them locally, especially for fasting.</li>
+<li><strong>Qibla direction</strong> depends on your location and your phone’s compass sensor. Magnets, metal and poor calibration can make it wrong.</li>
+<li><strong>Azan and reminders</strong> can be delayed or stopped by your phone’s battery saving, volume, notification or permission settings. Do not rely on the app as your only reminder.</li>
+<li><strong>Qaza totals</strong> are estimates based on the information you enter.</li>
+<li><strong>Prayer guides, translations and other religious content</strong> are for general learning and are not a religious ruling (fatwa). Please ask a qualified scholar about your own situation.</li>
+</ul>
+<p>We take care with the Quran text and other content. If you find a mistake, please email us so that we can correct it.</p>
+    </section>
+
+    <section id="premium">
+      <h2>4. Premium and payments</h2>
+<p>The app is free to use and shows ads. Optional <strong>Premium</strong> removes ads and unlocks every theme and wallpaper. It is sold through Google Play as a <strong>monthly</strong>, <strong>6-month</strong> or <strong>yearly</strong> subscription.</p>
+<ul>
+<li>The price, billing period and any trial are shown on the Google Play purchase screen before you pay.</li>
+<li>Google Play processes all payments. We do not receive your card details.</li>
+<li>Each subscription renews automatically at the end of its period (one month, six months or one year) until you cancel. You can cancel at any time in Google Play under <strong>Payments &amp; subscriptions</strong>. Uninstalling the app does not cancel a subscription.</li>
+<li>After you cancel, Premium normally stays active until the end of the period you have paid for.</li>
+<li>If a price changes, Google Play will notify you as its rules require, and you can cancel before the new price applies.</li>
+</ul>
+    </section>
+
+    <section id="refunds">
+      <h2>5. Refunds</h2>
+<p>Refund requests are handled through Google Play under its <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener noreferrer">refund policy</a>. You can also email us if you have a problem with a purchase. Nothing in these terms removes any refund, withdrawal or cancellation right that the law gives you.</p>
+    </section>
+
+    <section id="ads">
+      <h2>6. Ads and third-party services</h2>
+<p>The free version shows ads supplied by Google AdMob. Some features open other services, such as Google Maps for nearby mosques. Those services have their own terms, and we do not control them. An ad in the app is not our endorsement of the advertiser. If you see an unsuitable ad, please email us a screenshot so that we can try to block it.</p>
+<p>Our <a href="./">Privacy Policy</a> explains how information is handled.</p>
+    </section>
+
+    <section id="records">
+      <h2>7. Your records</h2>
+<p>Your prayer records and settings are stored only on your device. We have no copy and cannot restore them. They can be lost if you uninstall the app, clear its data, reset it, or lose or change your phone.</p>
+    </section>
+
+    <section id="use">
+      <h2>8. Acceptable use</h2>
+<p>You must not:</p>
+<ul>
+<li>use the app for anything unlawful;</li>
+<li>copy, sell or republish the app, or present it as your own;</li>
+<li>bypass Premium, ads or security features;</li>
+<li>reverse engineer the app, except where the law allows it.</li>
+</ul>
+<p>If you share an ayah, translation or hadith from the app, please do not change its text.</p>
+    </section>
+
+    <section id="ownership">
+      <h2>9. Content and ownership</h2>
+<p>The app’s design, name, logo and original material belong to us. Quran recitations, translations, Azan audio and other third-party material belong to their respective owners, and these terms do not give you any rights in that material, except where it is offered under an open licence, such as Creative Commons, whose terms continue to apply. If you believe that something in the app infringes your rights, please email us and we will review it and, where appropriate, correct or remove it.</p>
+    </section>
+
+    <section id="changes">
+      <h2>10. Updates and ending use</h2>
+<p>We may update, change or remove features to improve the app, fix problems or follow legal and Google Play requirements. You can stop using the app at any time by uninstalling it. Please cancel any subscription separately in Google Play.</p>
+<p>We may update these terms. The revised page will show a new date. If a change materially affects your rights, we will give reasonable notice where practical, for example in the app or on its store page.</p>
+    </section>
+
+    <section id="liability">
+      <h2>11. Our responsibility to you</h2>
+<p>We work to keep the app accurate and reliable, but we cannot promise that it will always be available, free of errors or suitable for every purpose. To the extent that the law allows, we are not responsible for loss caused by phone settings, sensors, third-party services, or events outside our reasonable control, or for loss that we could not reasonably have foreseen.</p>
+<p><strong>Your legal rights as a consumer are not affected.</strong> Nothing in these terms limits any responsibility that cannot legally be limited.</p>
+    </section>
+
+    <section id="law">
+      <h2>12. Law and disputes</h2>
+<p>These terms are governed by the laws of Pakistan. If you are a consumer living in another country, you also keep the protection of the mandatory laws of that country and may bring a claim in its courts where those laws allow it.</p>
+<p>Please contact us first. We will try to resolve any problem with you directly.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>13. Contact</h2>
+      <p>For questions about these terms, contact us at:</p>
+      <p><a href="mailto:islamofficialeverywhere@gmail.com">islamofficialeverywhere@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>Islam Everywhere · Android package <code>com.islamofficialeverywhere.app</code></p>
+    </footer>
+  </main>
+</body>
+</html>
